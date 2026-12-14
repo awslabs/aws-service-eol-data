@@ -4,6 +4,26 @@ All notable changes to this dataset are recorded here. The format is based on
 Keep a Changelog. Releases are dated; consumers should pin to a tagged release
 rather than tracking `main`.
 
+## [2.2.0] - 2026-12-14
+
+### Added
+- **Amazon RDS for SQL Server 2012, 2014 and 2016** (documentation-sourced). The Health Version Catalog and the RDS API carry no SQL Server lifecycle dates, so the entries come from the RDS User Guide deprecation schedule ("Microsoft SQL Server versions on Amazon RDS"). `engine` is `sqlserver` and `versionNumber` is the RDS major version, as the RDS API names it: `11.00` (2012), `12.00` (2014), `13.00` (2016). SQL Server 2016: `BLOCK_RESOURCE_CREATE` 2026-01-15 (`CREATE_BLOCKED`) and `END_OF_SUPPORT` 2026-07-14 (`AUTO_UPGRADE`). SQL Server 2014: `END_OF_SUPPORT` 2024-06-01. SQL Server 2012: `BLOCK_RESOURCE_CREATE` 2021-09-01 and `END_OF_SUPPORT` 2022-06-01. RDS for SQL Server has no Extended Support, so there is no extended-support event. SQL Server 2017 and later are not included until RDS publishes dates for them. Suggested by @mangeshraut712 in #9; thank you.
+- **Three retired Lambda runtimes** (documentation-sourced, from the deprecated runtimes table): `dotnetcore3.1`, `nodejs12.x` and `python3.6`. Each has `END_OF_SUPPORT`, `BLOCK_RESOURCE_CREATE` and `BLOCK_RESOURCE_UPDATE`. A CI check keyed on `status` now finds them as `DEPRECATED` instead of "not found".
+- **Amazon EMR `emr-spark-8.0`, `emr-spark-8.1` (LTS) and `emr-spark-8.2`** (documentation-sourced; the API does not return them yet). `END_OF_SUPPORT` is the "End of support start date" and `END_OF_LIFE` the "End of life start date" of the EMR Support Lifecycle table. Long Term Support releases go straight to End of Life, so `emr-spark-8.1` has both events on 2029-09-08.
+- Entries newly returned by the Health Version Catalog API: OpenSearch 3.7 and 3.9, and the Amazon Bedrock models `openai.gpt-6.2-astra` and `openai.gpt-6.2-sol`.
+
+### Changed
+- **RDS for MySQL 9.7, Amazon Aurora PostgreSQL 18 and Aurora MySQL 8.4 now come from the API**, so their documentation-sourced entries are removed. The API dates equal the documented ones for MySQL 9.7 and Aurora PostgreSQL 18. Aurora MySQL 8.4 gains `STANDARD_SUPPORT_END` 2032-04-30 and `SUPPORTED` 2026-05-21 (the Aurora MySQL release calendar gives April 2032).
+- **Lambda `nodejs26.x` and `python3.15` events, and the `nodejs22.x` `END_OF_SUPPORT` date, now come from the API.** The API returns the same dates the documentation gives (`nodejs26.x` 2029-04-30, 2029-06-01, 2029-07-01; `python3.15` 2029-06-30, 2029-07-31, 2029-08-31; `nodejs22.x` end of support 2027-05-30), so the 7 corrections for them are removed.
+- **Every documentation-sourced entry and correction was re-checked against the AWS documentation on 2026-12-14.** All 31 entries and all 30 remaining corrections match the pages cited in `provenance.sourceUrl`; `provenance.lastVerified` is 2026-12-14. The API still returns the old Amazon EMR dates (for example `END_OF_SUPPORT` 2026-07-31 for 7.0.0 to 7.2.x), so the 28 EMR corrections stay.
+- **Lambda source links now point at the page that holds the data.** The 13 older documentation-sourced Lambda entries cited `lambda-runtimes.html`, which now lists supported runtimes only. They (and the 3 new Lambda entries) cite the Runtime deprecation page, `runtime-support-policy.html`, which has the deprecated runtimes table and the 30-day and 60-day block rules. The Lambda behavior notes on all 121 Lambda events cite the same page. Only `provenance.sourceUrl` and `behavior.sourceUrl` change; no date, status or outcome does.
+- **Status changes since v2.1.0** (computed from the dates): EKS 1.34 is `EXTENDED_SUPPORT`; the Amazon Bedrock model `twelvelabs.marengo-embed-2-7-v1:0` is `END_OF_LIFE`. The full list is in `data/changes.json`.
+- The dataset has 331 entries (300 from the API, 31 documentation-sourced). `generatedAt` and `lastUpdated` are 2026-12-14.
+
+### Documentation
+- README: the Lambda, Aurora, MariaDB and EMR notes under "Covered Services" now describe what is documentation-sourced today, and add SQL Server. The corrected-dates table drops `nodejs22.x`, and "Events added from the documentation" is empty until the API misses an event again.
+- README: a note that the Amazon EMR documentation pages disagree for releases 7.3.0 to 7.10.0. The per-release pages and the API give end of support 2026-10-16 (7.3.0) and similar dates, while the EMR standard support page gives 2027-08-31. The dataset follows the standard support page and keeps the API value in `correction.apiDate`.
+
 ## [2.1.0] - 2026-11-26
 
 ### Added

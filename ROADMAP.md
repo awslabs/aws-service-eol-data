@@ -46,12 +46,27 @@ from official AWS documentation cited in `provenance.sourceUrl`.
   documented date. The API lists 5.x and 6.x as ranges; until they are split, those
   two ranges take the earliest documented date.
 
+## Shipped in v2.2
+
+- **Amazon RDS for SQL Server 2012, 2014 and 2016** through the documentation overlay
+  (`engine` `sqlserver`, `versionNumber` the RDS major version: `11.00`, `12.00`,
+  `13.00`). The RDS API returns no lifecycle dates for SQL Server, so the dates come
+  from the RDS User Guide deprecation schedule.
+- **Retired Lambda runtimes** `dotnetcore3.1`, `nodejs12.x` and `python3.6`, so a
+  status-based check finds them as `DEPRECATED` instead of "not found".
+- **Amazon EMR `emr-spark-8.0`, `8.1` (LTS) and `8.2`**, which the API does not return
+  yet.
+- **Every documentation-sourced entry and correction re-checked** against the cited AWS
+  page on the release date, and the entries the API now returns (RDS for MySQL 9.7,
+  Aurora PostgreSQL 18, Aurora MySQL 8.4, Lambda `nodejs26.x` and `python3.15`)
+  switched to API data.
+
 ## Planned
 
-- **More coverage through the documentation overlay** - Amazon RDS for SQL Server,
-  Oracle, and Db2 (every major or minor version the RDS documentation gives a
-  deprecation date for; none of them has RDS Extended Support). Only dates the AWS
-  documentation states are added.
+- **More coverage through the documentation overlay** - Amazon RDS for Oracle and Db2,
+  and SQL Server 2017 and later once RDS publishes dates for them (every major or
+  minor version the RDS documentation gives a deprecation date for; none of them has
+  RDS Extended Support). Only dates the AWS documentation states are added.
 - **Freshness automation** - a scheduled monthly rebuild with tests, validation, and
   the pricing join check. A person reviews each rebuild before it is published.
 - **Upcoming-milestones view** - a generated file of lifecycle events in the next

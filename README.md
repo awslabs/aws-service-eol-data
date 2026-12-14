@@ -240,7 +240,6 @@ Corrected entries today:
 
 | Entry | Event | API date | Dataset date | Source |
 |-------|-------|----------|--------------|--------|
-| Lambda `nodejs22.x` | `END_OF_SUPPORT` | 2027-04-30 | 2027-05-30 | [Lambda runtimes](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html) |
 | Aurora `aurora-postgresql/14` | `SUPPORTED` | 2022-03-10 | 2022-02-24 | [Aurora PostgreSQL release calendar](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html) |
 | RDS `postgresql/16` | `SUPPORTED` | 2023-11-17 | 2023-11-20 | [RDS PostgreSQL release calendar](https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html) |
 | Amazon EMR `2.x`, `3.x`, `4.x`, `5.x`, `6.x` | `END_OF_SUPPORT`, `END_OF_LIFE` | 2026-07-31, 2027-08-01 | 2026-09-01, 2027-09-01 | [EMR standard support](https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html) |
@@ -248,12 +247,9 @@ Corrected entries today:
 
 The EMR support policy changed on 14 August 2026 (free Extended Support for 5.36, 6.6 to 6.15 and 7.0 to 7.10), and the API dates do not show it yet. The API lists EMR 5.x and 6.x as ranges whose members have different documented dates, so those two ranges take the earliest documented date (5.36 and 6.6 to 6.15 are documented as 2027-06-30 and 2028-07-01).
 
-Events added from the documentation today:
+**The EMR documentation pages do not agree for 7.3.0 to 7.10.0.** The per-release pages for 7.3.0 and later have their own lifecycle table (checked on 2026-12-14: 7.3.0, 7.4.0, 7.10.0 and 7.14.0; the 7.0.0, 6.15.0 and 5.36.0 pages have none). For 7.3.0, 7.4.0 and 7.10.0 that table gives the same end of support and end of life dates as the API (for example 7.3.0: 2026-10-16 and 2027-10-16), while the [EMR standard support](https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html) page gives 2027-08-31 and 2028-08-31 for them. For 7.14.0, which is outside the extension, the pages and the API agree. The dataset follows the standard support page, because it states the policy and its change history, and keeps the API value in `correction.apiDate` on each corrected event. If you want the API and release-page dates, take `correction.apiDate` wherever a `correction` is present. This changes if AWS confirms one of the pages.
 
-| Entry | Events | Dates | Source |
-|-------|--------|-------|--------|
-| Lambda `nodejs26.x` | `END_OF_SUPPORT`, `BLOCK_RESOURCE_CREATE`, `BLOCK_RESOURCE_UPDATE` | 2029-04-30, 2029-06-01, 2029-07-01 | [Lambda runtimes](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html) |
-| Lambda `python3.15` | `END_OF_SUPPORT`, `BLOCK_RESOURCE_CREATE`, `BLOCK_RESOURCE_UPDATE` | 2029-06-30, 2029-07-31, 2029-08-31 | [Lambda runtimes](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html) |
+Events added from the documentation today: none. The API now returns every event the documentation lists for the versions in this dataset (Lambda `nodejs26.x` and `python3.15` were the last two, added in v2.1 and returned by the API since 2026-12-14).
 
 ### Flat exports
 
@@ -409,7 +405,7 @@ for e in data["entries"]:
 
 | Service | `serviceCode` | Engines / variants |
 |---------|---------------|--------------------|
-| Amazon RDS | `rds` | MySQL, PostgreSQL, MariaDB |
+| Amazon RDS | `rds` | MySQL, PostgreSQL, MariaDB, SQL Server (documentation-sourced, see the note below) |
 | Amazon Aurora | `rds-aurora` | MySQL-Compatible, PostgreSQL-Compatible |
 | Amazon EKS | `eks` | Kubernetes versions |
 | AWS Lambda | `lambda` | Python, Node.js, Java, .NET, Ruby, Go, and OS-only runtimes (see the note below) |
@@ -417,15 +413,17 @@ for e in data["entries"]:
 | Amazon OpenSearch Service | `opensearch` | OpenSearch, Elasticsearch (legacy) |
 | Amazon MSK | `msk` | Apache Kafka versions |
 | Amazon DocumentDB | `docdb` | Engine major/minor versions |
-| Amazon EMR | `emr` | Release series (for example `6.x`, `7.10.0`) |
+| Amazon EMR | `emr` | Release series (for example `6.x`, `7.10.0`) and the `emr-spark-8.x` releases |
 | Amazon MQ | `mq` | ActiveMQ, RabbitMQ (documentation-sourced, see the note below) |
 | Amazon Bedrock | `bedrock` | Foundation models (by provider) |
 
-The Health Version Catalog does not return most deprecated Lambda runtimes. v2.0 adds 13 of them from the [Lambda runtimes](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html) deprecated-runtimes table (for example `python3.9`, `nodejs18.x`, `dotnet6`, `java8`, `go1.x`), marked `DOCS_CRAWLED` / `NEEDS_REVIEW` with `provenance.sourceUrl` set. These are the deprecated runtimes whose block-function-update date has not passed. Runtimes that can no longer be updated at all (for example `dotnetcore3.1`, `nodejs12.x`) are not included, so a CI/CD check like the one above still fails closed on them as "not found".
+The Health Version Catalog does not return most deprecated Lambda runtimes. The dataset adds 16 of them from the [Lambda runtime deprecation](https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html) table (for example `python3.9`, `nodejs18.x`, `dotnet6`, `java8`, `go1.x`, and the retired `dotnetcore3.1`, `nodejs12.x` and `python3.6`), marked `DOCS_CRAWLED` / `NEEDS_REVIEW` with `provenance.sourceUrl` set. The container-only `dotnet7` runtime, which has no block dates, is not included. A CI/CD check like the one above fails closed on a runtime the dataset does not list, as "not found".
 
-The Health Version Catalog also does not return Amazon Aurora PostgreSQL 18 or Aurora MySQL 8.4 yet. v2.0 adds both from the Aurora release calendars, marked `DOCS_CRAWLED` / `NEEDS_REVIEW`. Aurora PostgreSQL 18 has its release, end of standard support and end of Extended Support dates. Aurora MySQL 8.4 has no lifecycle events yet, because the calendar gives end of standard support as a month only (April 2032) and Extended Support dates as to be determined; it reports `STANDARD_SUPPORT` until AWS publishes exact dates.
+Amazon Aurora PostgreSQL 18, Aurora MySQL 8.4 and RDS for MySQL 9.7 were documentation-sourced until the Health Version Catalog started returning them (2026-12-14). They are API entries now. Aurora MySQL 8.4 has only `SUPPORTED` and `STANDARD_SUPPORT_END` (2032-04-30): the Aurora MySQL release calendar gives Extended Support dates as to be determined, so the version has no `EXTENDED_SUPPORT_END` yet.
 
-The Health Version Catalog also does not return Amazon RDS for MariaDB 12.3 yet. It is added from the [RDS for MariaDB versions](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MariaDB.Concepts.VersionMgmt.html) page, marked `DOCS_CRAWLED` / `NEEDS_REVIEW`, with its RDS release date (2026-08-07) only: the page gives end of standard support as a month (June 2029).
+Amazon RDS for SQL Server is not in the Health Version Catalog, and the RDS API returns no lifecycle dates for it. The dataset carries SQL Server 2012, 2014 and 2016 from the deprecation schedule in [Microsoft SQL Server versions on Amazon RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html), marked `DOCS_CRAWLED` / `NEEDS_REVIEW`. `engine` is `sqlserver` and `versionNumber` is the RDS major version (`11.00` is SQL Server 2012, `12.00` is 2014, `13.00` is 2016). Each version has an `END_OF_SUPPORT` event whose `behavior` is `AUTO_UPGRADE` (Amazon RDS schedules the remaining instances to migrate to a later SQL Server version), and, where the page gives a date, a `BLOCK_RESOURCE_CREATE` event (`CREATE_BLOCKED`: RDS stops creating new instances). RDS for SQL Server has no Extended Support. SQL Server 2017 and later are not included until RDS publishes dates for them.
+
+Amazon EMR `emr-spark-8.0`, `emr-spark-8.1` (LTS) and `emr-spark-8.2` are not returned by the Health Version Catalog. They are added from the [EMR standard support](https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html) Support Lifecycle table, marked `DOCS_CRAWLED` / `NEEDS_REVIEW`, and `versionNumber` is the name the table uses. `END_OF_SUPPORT` is the table's "End of support start date" and `END_OF_LIFE` its "End of life start date". Long Term Support releases go straight to End of Life, so `emr-spark-8.1` has both events on the same date.
 
 Amazon MQ (ActiveMQ, RabbitMQ) is not in the Health Version Catalog. v2.0 carries every version listed in the Amazon MQ version-support tables, from the [ActiveMQ](https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html) and [RabbitMQ](https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-support.html) pages, marked `DOCS_CRAWLED` / `NEEDS_REVIEW`: ActiveMQ 5.15 to 5.19 and RabbitMQ 3.12, 3.13, 4.2 and 4.3. The `version` field reads `activemq/5.18` or `rabbitmq/3.13`, and `engine` is `activemq` or `rabbitmq`. Versions with an end-of-support date carry one `END_OF_SUPPORT` event whose `behavior` is `AUTO_UPGRADE`: Amazon MQ upgrades the brokers to the next supported version within 45 days. Versions the tables list without a date have no events yet. RabbitMQ 3.9, 3.10 and 3.11, which `v1.0.0` carried, are no longer in the Amazon MQ tables, so they are not in v2.0; their brokers were upgraded automatically after end of support.
 
