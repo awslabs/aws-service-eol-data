@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
-  "lastUpdated": "2026-11-26",
-  "generatedAt": "2026-11-26",
+  "lastUpdated": "2026-12-14",
+  "generatedAt": "2026-12-14",
   "_disclaimer": "Community republication of AWS lifecycle data, NOT an official AWS API. Dates come from the AWS Health Version Catalog API, plus clearly marked documentation-sourced entries (provenance.source DOCS_CRAWLED) for versions the API does not return. For production use, pin to a tagged release rather than tracking the main branch.",
   "entries": [
     {
@@ -68,7 +68,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -135,7 +135,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -162,7 +162,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -189,7 +189,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -216,7 +216,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -243,7 +243,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -310,7 +310,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -337,7 +337,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -364,7 +364,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -431,7 +431,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -458,7 +458,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -525,7 +525,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -592,7 +592,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -659,7 +659,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -686,7 +686,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -713,7 +713,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -740,7 +740,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -767,7 +767,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -794,7 +794,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -861,7 +861,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -928,7 +928,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -995,7 +995,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1062,7 +1062,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1089,7 +1089,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1116,7 +1116,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1143,7 +1143,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1170,7 +1170,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1197,7 +1197,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1264,7 +1264,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1291,7 +1291,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1318,7 +1318,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1345,7 +1345,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1372,7 +1372,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1439,7 +1439,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1466,7 +1466,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1493,7 +1493,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1560,7 +1560,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1587,7 +1587,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1654,7 +1654,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1681,7 +1681,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1708,7 +1708,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1775,7 +1775,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1842,7 +1842,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1869,7 +1869,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1896,7 +1896,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1923,7 +1923,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -1950,7 +1950,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2017,7 +2017,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2044,7 +2044,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2071,7 +2071,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2098,7 +2098,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2125,7 +2125,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2192,7 +2192,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2259,7 +2259,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2326,7 +2326,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2393,7 +2393,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2460,7 +2460,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2527,7 +2527,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2594,7 +2594,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2661,7 +2661,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2728,7 +2728,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2795,7 +2795,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2862,7 +2862,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2889,7 +2889,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2916,7 +2916,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2943,7 +2943,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2970,7 +2970,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -2997,7 +2997,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3024,7 +3024,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3051,7 +3051,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3078,7 +3078,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3145,7 +3145,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3172,7 +3172,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3199,7 +3199,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3226,7 +3226,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3293,7 +3293,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3320,7 +3320,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3347,7 +3347,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3374,7 +3374,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3401,7 +3401,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3428,7 +3428,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3455,7 +3455,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3482,7 +3482,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3509,7 +3509,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3536,7 +3536,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3563,7 +3563,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3590,7 +3590,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3617,7 +3617,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3644,7 +3644,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3671,7 +3671,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3698,7 +3698,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3725,7 +3725,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3752,7 +3752,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3779,7 +3779,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3806,7 +3806,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3833,7 +3833,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3860,7 +3860,61 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "BEDROCK",
+      "version": "openai.gpt-6.2-astra",
+      "title": "OpenAI GPT-6.2 Astra",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "SUPPORTED",
+          "date": "2026-11-16",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [],
+          "description": "OpenAI GPT-6.2 Astra available on Amazon Bedrock"
+        }
+      ],
+      "serviceCode": "bedrock",
+      "engine": "openai",
+      "versionNumber": null,
+      "status": "STANDARD_SUPPORT",
+      "provenance": {
+        "source": "API",
+        "confidence": "VERIFIED",
+        "sourceUrl": null,
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "BEDROCK",
+      "version": "openai.gpt-6.2-sol",
+      "title": "OpenAI GPT-6.2 Sol",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "SUPPORTED",
+          "date": "2026-11-16",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [],
+          "description": "OpenAI GPT-6.2 Sol available on Amazon Bedrock"
+        }
+      ],
+      "serviceCode": "bedrock",
+      "engine": "openai",
+      "versionNumber": null,
+      "status": "STANDARD_SUPPORT",
+      "provenance": {
+        "source": "API",
+        "confidence": "VERIFIED",
+        "sourceUrl": null,
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3887,7 +3941,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3914,7 +3968,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3941,7 +3995,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3968,7 +4022,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -3995,7 +4049,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4022,7 +4076,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4049,7 +4103,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4076,7 +4130,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4103,7 +4157,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4130,7 +4184,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4157,7 +4211,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4184,7 +4238,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4211,7 +4265,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4238,7 +4292,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4265,7 +4319,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4292,7 +4346,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4319,7 +4373,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4346,7 +4400,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4373,7 +4427,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4400,7 +4454,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4427,7 +4481,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4454,7 +4508,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4516,12 +4570,12 @@
       "serviceCode": "bedrock",
       "engine": "twelvelabs",
       "versionNumber": null,
-      "status": "EXTENDED_SUPPORT",
+      "status": "END_OF_LIFE",
       "provenance": {
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4548,7 +4602,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4615,7 +4669,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4642,7 +4696,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4669,7 +4723,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4736,7 +4790,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4803,7 +4857,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4830,7 +4884,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4857,7 +4911,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4884,7 +4938,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4911,7 +4965,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4938,7 +4992,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -4965,7 +5019,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5030,7 +5084,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5057,7 +5111,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5084,7 +5138,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5111,7 +5165,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5138,7 +5192,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5165,7 +5219,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5234,7 +5288,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5303,7 +5357,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5372,7 +5426,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5441,7 +5495,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5505,12 +5559,12 @@
       "serviceCode": "eks",
       "engine": null,
       "versionNumber": "1.34",
-      "status": "STANDARD_SUPPORT",
+      "status": "EXTENDED_SUPPORT",
       "provenance": {
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5579,7 +5633,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5648,7 +5702,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5717,7 +5771,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5773,7 +5827,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5829,7 +5883,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5885,7 +5939,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5941,7 +5995,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5968,7 +6022,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -5995,7 +6049,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6022,7 +6076,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6049,7 +6103,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6076,7 +6130,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6103,7 +6157,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6130,7 +6184,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6157,7 +6211,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6184,7 +6238,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6208,7 +6262,7 @@
             "apiDate": "2027-08-01",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6232,7 +6286,7 @@
             "apiDate": "2026-07-31",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6260,7 +6314,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6284,7 +6338,7 @@
             "apiDate": "2027-08-01",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6308,7 +6362,7 @@
             "apiDate": "2026-07-31",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6336,7 +6390,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6360,7 +6414,7 @@
             "apiDate": "2027-08-01",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6384,7 +6438,7 @@
             "apiDate": "2026-07-31",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6412,7 +6466,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6436,7 +6490,7 @@
             "apiDate": "2027-08-01",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6460,7 +6514,7 @@
             "apiDate": "2026-07-31",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6488,7 +6542,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6512,7 +6566,7 @@
             "apiDate": "2027-08-01",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6536,7 +6590,7 @@
             "apiDate": "2026-07-31",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6564,7 +6618,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6588,7 +6642,7 @@
             "apiDate": "2027-08-01",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6612,7 +6666,7 @@
             "apiDate": "2026-07-31",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6640,7 +6694,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6663,7 +6717,7 @@
             "apiDate": "2027-10-16",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6687,7 +6741,7 @@
             "apiDate": "2026-10-16",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6715,7 +6769,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6738,7 +6792,7 @@
             "apiDate": "2027-11-13",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6762,7 +6816,7 @@
             "apiDate": "2026-11-13",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6790,7 +6844,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6813,7 +6867,7 @@
             "apiDate": "2027-11-21",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6837,7 +6891,7 @@
             "apiDate": "2026-11-21",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6865,7 +6919,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6888,7 +6942,7 @@
             "apiDate": "2028-01-10",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6913,7 +6967,7 @@
             "apiDate": "2027-01-10",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6941,7 +6995,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -6964,7 +7018,7 @@
             "apiDate": "2028-02-06",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -6989,7 +7043,7 @@
             "apiDate": "2027-02-06",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -7017,7 +7071,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7040,7 +7094,7 @@
             "apiDate": "2028-03-07",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -7065,7 +7119,7 @@
             "apiDate": "2027-03-07",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -7093,7 +7147,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7116,7 +7170,7 @@
             "apiDate": "2028-05-19",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -7141,7 +7195,7 @@
             "apiDate": "2027-05-20",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -7169,7 +7223,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7192,7 +7246,7 @@
             "apiDate": "2028-08-15",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -7217,7 +7271,7 @@
             "apiDate": "2027-08-16",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           },
           "behavior": {
             "conditionalOn": null,
@@ -7245,7 +7299,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7309,7 +7363,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7373,7 +7427,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7437,7 +7491,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7501,7 +7555,199 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "ELASTICMAPREDUCE",
+      "version": "emr-spark-8.0",
+      "title": "Amazon EMR emr-spark-8.0",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "END_OF_LIFE",
+          "date": "2029-05-21",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "End of life: Amazon EMR emr-spark-8.0 can be removed from the API and SDK",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "New-cluster launches on the release are blocked (EMR reserves the right to withdraw the release from API/SDK on a case-by-case basis). Existing clusters CONTINUE TO RUN and remain fully manageable via API: you can still terminate or upgrade/modify them. Not force-upgraded, not force-terminated.",
+            "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2028-05-21",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT",
+            "AVAILABILITY"
+          ],
+          "description": "End of support: Amazon EMR emr-spark-8.0",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "RUNS_UNPATCHED",
+            "note": "Release removed from the Console but still available via API/CLI. Existing clusters run without disruption and you can STILL launch new clusters via API/CLI; only fixes, patches, and technical support stop. EMR does not force-upgrade or terminate.",
+            "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "SUPPORTED",
+          "date": "2026-05-21",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [],
+          "description": "Amazon EMR emr-spark-8.0 released"
+        }
+      ],
+      "serviceCode": "emr",
+      "engine": null,
+      "versionNumber": "emr-spark-8.0",
+      "status": "STANDARD_SUPPORT",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "ELASTICMAPREDUCE",
+      "version": "emr-spark-8.1",
+      "title": "Amazon EMR emr-spark-8.1",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "END_OF_LIFE",
+          "date": "2029-09-08",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "End of life: Amazon EMR emr-spark-8.1 can be removed from the API and SDK",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "New-cluster launches on the release are blocked (EMR reserves the right to withdraw the release from API/SDK on a case-by-case basis). Existing clusters CONTINUE TO RUN and remain fully manageable via API: you can still terminate or upgrade/modify them. Not force-upgraded, not force-terminated.",
+            "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2029-09-08",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT",
+            "AVAILABILITY"
+          ],
+          "description": "End of support: Amazon EMR emr-spark-8.1",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "RUNS_UNPATCHED",
+            "note": "Release removed from the Console but still available via API/CLI. Existing clusters run without disruption and you can STILL launch new clusters via API/CLI; only fixes, patches, and technical support stop. EMR does not force-upgrade or terminate.",
+            "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "SUPPORTED",
+          "date": "2026-09-08",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [],
+          "description": "Amazon EMR emr-spark-8.1 released"
+        }
+      ],
+      "serviceCode": "emr",
+      "engine": null,
+      "versionNumber": "emr-spark-8.1",
+      "status": "STANDARD_SUPPORT",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "ELASTICMAPREDUCE",
+      "version": "emr-spark-8.2",
+      "title": "Amazon EMR emr-spark-8.2",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "END_OF_LIFE",
+          "date": "2029-11-18",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "End of life: Amazon EMR emr-spark-8.2 can be removed from the API and SDK",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "New-cluster launches on the release are blocked (EMR reserves the right to withdraw the release from API/SDK on a case-by-case basis). Existing clusters CONTINUE TO RUN and remain fully manageable via API: you can still terminate or upgrade/modify them. Not force-upgraded, not force-terminated.",
+            "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2028-11-18",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT",
+            "AVAILABILITY"
+          ],
+          "description": "End of support: Amazon EMR emr-spark-8.2",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "RUNS_UNPATCHED",
+            "note": "Release removed from the Console but still available via API/CLI. Existing clusters run without disruption and you can STILL launch new clusters via API/CLI; only fixes, patches, and technical support stop. EMR does not force-upgrade or terminate.",
+            "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "SUPPORTED",
+          "date": "2026-11-18",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [],
+          "description": "Amazon EMR emr-spark-8.2 released"
+        }
+      ],
+      "serviceCode": "emr",
+      "engine": null,
+      "versionNumber": "emr-spark-8.2",
+      "status": "STANDARD_SUPPORT",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-standard-support.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7524,7 +7770,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7542,7 +7788,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7560,7 +7806,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -7572,8 +7818,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7596,7 +7842,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7614,7 +7860,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7632,7 +7878,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -7645,7 +7891,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7668,7 +7914,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -7681,7 +7927,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7704,7 +7950,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7722,7 +7968,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7740,7 +7986,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -7753,7 +7999,79 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "LAMBDA",
+      "version": "dotnetcore3.1",
+      "title": ".NET Core 3.1 Lambda Runtime",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_CREATE",
+          "date": "2023-04-03",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Cannot create new Lambda functions using this runtime",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_UPDATE",
+          "date": "2023-05-03",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Cannot update existing Lambda functions using this runtime",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "UPDATE_BLOCKED",
+            "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2023-04-03",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT"
+          ],
+          "description": "Runtime no longer receives security patches or updates",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "RUNS_UNPATCHED",
+            "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        }
+      ],
+      "serviceCode": "lambda",
+      "engine": "dotnetcore",
+      "versionNumber": "3.1",
+      "status": "DEPRECATED",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7776,7 +8094,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7794,7 +8112,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7812,7 +8130,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -7824,8 +8142,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7848,7 +8166,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7866,7 +8184,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7884,7 +8202,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -7896,8 +8214,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7920,7 +8238,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7938,7 +8256,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -7956,7 +8274,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -7969,7 +8287,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -7992,7 +8310,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8010,7 +8328,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8028,7 +8346,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8041,7 +8359,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8064,7 +8382,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8082,7 +8400,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8100,7 +8418,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8113,7 +8431,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8136,7 +8454,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8154,7 +8472,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8172,7 +8490,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8185,7 +8503,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8208,7 +8526,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8226,7 +8544,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8244,7 +8562,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8257,7 +8575,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8280,7 +8598,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8298,7 +8616,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8316,7 +8634,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8329,7 +8647,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8352,7 +8670,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8370,7 +8688,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8388,7 +8706,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8401,7 +8719,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8424,7 +8742,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8442,7 +8760,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8460,7 +8778,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8473,7 +8791,79 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "LAMBDA",
+      "version": "nodejs12.x",
+      "title": "Node.js 12 Lambda Runtime",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_CREATE",
+          "date": "2023-03-31",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Cannot create new Lambda functions using this runtime",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_UPDATE",
+          "date": "2023-04-30",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Cannot update existing Lambda functions using this runtime",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "UPDATE_BLOCKED",
+            "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2023-03-31",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT"
+          ],
+          "description": "Runtime no longer receives security patches or updates",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "RUNS_UNPATCHED",
+            "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        }
+      ],
+      "serviceCode": "lambda",
+      "engine": "nodejs",
+      "versionNumber": "12.x",
+      "status": "DEPRECATED",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8496,7 +8886,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8514,7 +8904,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8532,7 +8922,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8544,8 +8934,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8568,7 +8958,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8586,7 +8976,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8604,7 +8994,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8616,8 +9006,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8640,7 +9030,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8658,7 +9048,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8676,7 +9066,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8688,8 +9078,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8712,7 +9102,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8730,7 +9120,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8748,7 +9138,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8760,8 +9150,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8784,7 +9174,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8802,7 +9192,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8816,17 +9206,11 @@
             "END_OF_SUPPORT"
           ],
           "description": "Runtime deprecated — no longer receives security patches or technical support",
-          "correction": {
-            "apiDate": "2027-04-30",
-            "source": "DOCS_CRAWLED",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-            "lastVerified": "2026-11-18"
-          },
           "behavior": {
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8837,9 +9221,9 @@
       "status": "STANDARD_SUPPORT",
       "provenance": {
         "source": "API",
-        "confidence": "NEEDS_REVIEW",
+        "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8862,7 +9246,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8880,7 +9264,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8898,7 +9282,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8911,7 +9295,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -8930,17 +9314,11 @@
             "AVAILABILITY"
           ],
           "description": "Cannot create new Lambda functions using this runtime",
-          "correction": {
-            "apiDate": null,
-            "source": "DOCS_CRAWLED",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-            "lastVerified": "2026-11-26"
-          },
           "behavior": {
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8954,17 +9332,11 @@
             "AVAILABILITY"
           ],
           "description": "Cannot update existing Lambda functions using this runtime",
-          "correction": {
-            "apiDate": null,
-            "source": "DOCS_CRAWLED",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-            "lastVerified": "2026-11-26"
-          },
           "behavior": {
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -8977,18 +9349,12 @@
           "impactRisks": [
             "END_OF_SUPPORT"
           ],
-          "description": "Runtime no longer receives security patches or updates",
-          "correction": {
-            "apiDate": null,
-            "source": "DOCS_CRAWLED",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-            "lastVerified": "2026-11-26"
-          },
+          "description": "Runtime deprecated — no longer receives security patches or technical support",
           "behavior": {
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -8999,9 +9365,9 @@
       "status": "STANDARD_SUPPORT",
       "provenance": {
         "source": "API",
-        "confidence": "NEEDS_REVIEW",
+        "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9024,7 +9390,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9042,7 +9408,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9060,7 +9426,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9072,8 +9438,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9096,7 +9462,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9114,7 +9480,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9132,7 +9498,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9145,7 +9511,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9168,7 +9534,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9186,7 +9552,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9204,7 +9570,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9217,7 +9583,79 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "LAMBDA",
+      "version": "python3.6",
+      "title": "Python 3.6 Lambda Runtime",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_CREATE",
+          "date": "2022-07-18",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Cannot create new Lambda functions using this runtime",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_UPDATE",
+          "date": "2022-08-29",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Cannot update existing Lambda functions using this runtime",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "UPDATE_BLOCKED",
+            "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2022-07-18",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT"
+          ],
+          "description": "Runtime no longer receives security patches or updates",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "RUNS_UNPATCHED",
+            "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+            "confidence": "VERIFIED"
+          }
+        }
+      ],
+      "serviceCode": "lambda",
+      "engine": "python",
+      "versionNumber": "3.6",
+      "status": "DEPRECATED",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9240,7 +9678,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9258,7 +9696,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9276,7 +9714,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9288,8 +9726,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9312,7 +9750,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9330,7 +9768,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9348,7 +9786,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9360,8 +9798,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9384,7 +9822,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9402,7 +9840,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9420,7 +9858,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9432,8 +9870,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9456,7 +9894,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9474,7 +9912,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9492,7 +9930,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9505,7 +9943,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9528,7 +9966,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9546,7 +9984,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9564,7 +10002,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9577,7 +10015,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9600,7 +10038,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9618,7 +10056,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9636,7 +10074,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9649,7 +10087,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9672,7 +10110,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9690,7 +10128,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9708,7 +10146,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9721,7 +10159,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9744,7 +10182,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9762,7 +10200,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9780,7 +10218,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9793,7 +10231,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9812,17 +10250,11 @@
             "AVAILABILITY"
           ],
           "description": "Cannot create new Lambda functions using this runtime",
-          "correction": {
-            "apiDate": null,
-            "source": "DOCS_CRAWLED",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-            "lastVerified": "2026-11-26"
-          },
           "behavior": {
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9836,17 +10268,11 @@
             "AVAILABILITY"
           ],
           "description": "Cannot update existing Lambda functions using this runtime",
-          "correction": {
-            "apiDate": null,
-            "source": "DOCS_CRAWLED",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-            "lastVerified": "2026-11-26"
-          },
           "behavior": {
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9859,18 +10285,12 @@
           "impactRisks": [
             "END_OF_SUPPORT"
           ],
-          "description": "Runtime no longer receives security patches or updates",
-          "correction": {
-            "apiDate": null,
-            "source": "DOCS_CRAWLED",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-            "lastVerified": "2026-11-26"
-          },
+          "description": "Runtime deprecated — no longer receives security patches or technical support",
           "behavior": {
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9881,9 +10301,9 @@
       "status": "STANDARD_SUPPORT",
       "provenance": {
         "source": "API",
-        "confidence": "NEEDS_REVIEW",
+        "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9906,7 +10326,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9924,7 +10344,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9942,7 +10362,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -9954,8 +10374,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -9978,7 +10398,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -9996,7 +10416,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -10014,7 +10434,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -10026,8 +10446,8 @@
       "provenance": {
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
-        "lastVerified": "2026-11-18"
+        "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10050,7 +10470,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -10068,7 +10488,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -10086,7 +10506,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -10099,7 +10519,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10122,7 +10542,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -10140,7 +10560,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -10158,7 +10578,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -10171,7 +10591,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10194,7 +10614,7 @@
             "conditionalOn": null,
             "outcome": "CREATE_BLOCKED",
             "note": "At least 30 days after deprecation, cannot create new functions on this runtime.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -10212,7 +10632,7 @@
             "conditionalOn": null,
             "outcome": "UPDATE_BLOCKED",
             "note": "At least 60 days after deprecation, cannot update code/config of existing functions (except to a supported runtime).",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         },
@@ -10230,7 +10650,7 @@
             "conditionalOn": null,
             "outcome": "RUNS_UNPATCHED",
             "note": "Runtime deprecated, no security patches, but function invocations continue INDEFINITELY. No extended support, never force-upgraded or stopped.",
-            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html",
+            "sourceUrl": "https://docs.aws.amazon.com/lambda/latest/dg/runtime-support-policy.html",
             "confidence": "VERIFIED"
           }
         }
@@ -10243,7 +10663,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10280,7 +10700,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10317,7 +10737,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10354,7 +10774,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10371,7 +10791,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10388,7 +10808,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10425,7 +10845,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-support.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10442,7 +10862,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-support.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10459,7 +10879,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-support.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10476,7 +10896,7 @@
         "source": "DOCS_CRAWLED",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": "https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-support.html",
-        "lastVerified": "2026-11-18"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10513,7 +10933,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10550,7 +10970,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10596,7 +11016,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10642,7 +11062,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10688,7 +11108,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10734,7 +11154,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10780,7 +11200,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10826,7 +11246,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10872,7 +11292,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10918,7 +11338,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -10964,7 +11384,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11010,7 +11430,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11056,7 +11476,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11102,7 +11522,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11148,7 +11568,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11194,7 +11614,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11240,7 +11660,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11286,7 +11706,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11332,7 +11752,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11378,7 +11798,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11424,7 +11844,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11470,7 +11890,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11516,7 +11936,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11562,7 +11982,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11627,7 +12047,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11654,7 +12074,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11681,7 +12101,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11708,7 +12128,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11735,7 +12155,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11762,7 +12182,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11818,7 +12238,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11874,7 +12294,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11930,7 +12350,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -11986,7 +12406,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12042,7 +12462,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12098,7 +12518,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12154,7 +12574,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12210,7 +12630,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12266,7 +12686,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12322,7 +12742,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12378,7 +12798,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12434,7 +12854,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12490,7 +12910,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12546,7 +12966,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12602,7 +13022,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12658,7 +13078,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12714,7 +13134,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12770,7 +13190,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12826,7 +13246,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12882,7 +13302,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12938,7 +13358,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -12994,7 +13414,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13050,7 +13470,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13106,7 +13526,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13162,7 +13582,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13218,7 +13638,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13274,7 +13694,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13330,7 +13750,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13386,7 +13806,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13442,7 +13862,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13498,7 +13918,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13554,7 +13974,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13571,7 +13991,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13588,7 +14008,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13605,7 +14025,41 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "ES",
+      "version": "os/3.7",
+      "title": "Amazon OpenSearch 3.7",
+      "recommendedVersion": null,
+      "lifecycleEvents": [],
+      "serviceCode": "opensearch",
+      "engine": "opensearch",
+      "versionNumber": "3.7",
+      "status": "STANDARD_SUPPORT",
+      "provenance": {
+        "source": "API",
+        "confidence": "VERIFIED",
+        "sourceUrl": null,
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "ES",
+      "version": "os/3.9",
+      "title": "Amazon OpenSearch 3.9",
+      "recommendedVersion": null,
+      "lifecycleEvents": [],
+      "serviceCode": "opensearch",
+      "engine": "opensearch",
+      "versionNumber": "3.9",
+      "status": "STANDARD_SUPPORT",
+      "provenance": {
+        "source": "API",
+        "confidence": "VERIFIED",
+        "sourceUrl": null,
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13651,7 +14105,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13697,7 +14151,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13743,7 +14197,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13789,7 +14243,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13835,7 +14289,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13881,7 +14335,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -13950,7 +14404,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14019,7 +14473,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14088,7 +14542,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14154,10 +14608,10 @@
       "versionNumber": "9.7",
       "status": "STANDARD_SUPPORT",
       "provenance": {
-        "source": "DOCS_CRAWLED",
-        "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html",
-        "lastVerified": "2026-11-18"
+        "source": "API",
+        "confidence": "VERIFIED",
+        "sourceUrl": null,
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14226,7 +14680,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14295,7 +14749,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14364,7 +14818,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14433,7 +14887,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14502,7 +14956,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14565,7 +15019,7 @@
             "apiDate": "2023-11-17",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           }
         }
       ],
@@ -14577,7 +15031,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14646,7 +15100,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14715,7 +15169,154 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "RDS",
+      "version": "sqlserver/11.00",
+      "title": "Amazon RDS for SQL Server 2012 (11.00)",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_CREATE",
+          "date": "2021-09-01",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Amazon RDS starts disabling the creation of new RDS for SQL Server DB instances on SQL Server 2012",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "From this date Amazon RDS disables the creation of new RDS for SQL Server DB instances on this major version. Existing instances keep running until the end-of-support date.",
+            "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2022-06-01",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT",
+            "AVAILABILITY"
+          ],
+          "description": "Amazon RDS plans to end support of SQL Server 2012 on RDS for SQL Server",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "AUTO_UPGRADE",
+            "note": "Amazon RDS plans to end support of the major version. Remaining instances are scheduled to migrate to the next supported SQL Server major version named in the RDS User Guide (for SQL Server 2016, SQL Server 2019, latest minor version available). To avoid the automatic upgrade you can upgrade at a time that suits you. RDS for SQL Server has no Extended Support.",
+            "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+            "confidence": "VERIFIED"
+          }
+        }
+      ],
+      "serviceCode": "rds",
+      "engine": "sqlserver",
+      "versionNumber": "11.00",
+      "status": "DEPRECATED",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "RDS",
+      "version": "sqlserver/12.00",
+      "title": "Amazon RDS for SQL Server 2014 (12.00)",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2024-06-01",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT",
+            "AVAILABILITY"
+          ],
+          "description": "Amazon RDS plans to end support of SQL Server 2014 on RDS for SQL Server",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "AUTO_UPGRADE",
+            "note": "Amazon RDS plans to end support of the major version. Remaining instances are scheduled to migrate to the next supported SQL Server major version named in the RDS User Guide (for SQL Server 2016, SQL Server 2019, latest minor version available). To avoid the automatic upgrade you can upgrade at a time that suits you. RDS for SQL Server has no Extended Support.",
+            "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+            "confidence": "VERIFIED"
+          }
+        }
+      ],
+      "serviceCode": "rds",
+      "engine": "sqlserver",
+      "versionNumber": "12.00",
+      "status": "DEPRECATED",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+        "lastVerified": "2026-12-14"
+      }
+    },
+    {
+      "service": "RDS",
+      "version": "sqlserver/13.00",
+      "title": "Amazon RDS for SQL Server 2016 (13.00)",
+      "recommendedVersion": null,
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "BLOCK_RESOURCE_CREATE",
+          "date": "2026-01-15",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "AVAILABILITY"
+          ],
+          "description": "Amazon RDS starts disabling the creation of new RDS for SQL Server DB instances on SQL Server 2016",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "CREATE_BLOCKED",
+            "note": "From this date Amazon RDS disables the creation of new RDS for SQL Server DB instances on this major version. Existing instances keep running until the end-of-support date.",
+            "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "END_OF_SUPPORT",
+          "date": "2026-07-14",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT",
+            "AVAILABILITY"
+          ],
+          "description": "Amazon RDS plans to end support of SQL Server 2016 on RDS for SQL Server",
+          "behavior": {
+            "conditionalOn": null,
+            "outcome": "AUTO_UPGRADE",
+            "note": "Amazon RDS plans to end support of the major version. Remaining instances are scheduled to migrate to the next supported SQL Server major version named in the RDS User Guide (for SQL Server 2016, SQL Server 2019, latest minor version available). To avoid the automatic upgrade you can upgrade at a time that suits you. RDS for SQL Server has no Extended Support.",
+            "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+            "confidence": "VERIFIED"
+          }
+        }
+      ],
+      "serviceCode": "rds",
+      "engine": "sqlserver",
+      "versionNumber": "13.00",
+      "status": "DEPRECATED",
+      "provenance": {
+        "source": "DOCS_CRAWLED",
+        "confidence": "NEEDS_REVIEW",
+        "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/SQLServer.Concepts.General.VersionSupport.html",
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14784,7 +15385,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14853,7 +15454,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14861,16 +15462,49 @@
       "version": "aurora-mysql/8.4",
       "title": "Amazon Aurora MySQL 8.4",
       "recommendedVersion": null,
-      "lifecycleEvents": [],
+      "lifecycleEvents": [
+        {
+          "lifecycleEventType": "STANDARD_SUPPORT_END",
+          "date": "2032-04-30",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [
+            "END_OF_SUPPORT",
+            "BILLING"
+          ],
+          "description": "Standard Support End for Amazon Aurora MySQL 8.4",
+          "behavior": {
+            "conditionalOn": "EngineLifecycleSupport",
+            "branches": {
+              "open-source-rds-extended-support": "CHARGES_APPLY",
+              "open-source-rds-extended-support-disabled": "AUTO_UPGRADE"
+            },
+            "default": "CHARGES_APPLY",
+            "note": "Same model as RDS Standard. Aurora auto-enrolls in Extended Support (charges), auto-upgrades the minor; if disabled, auto-upgrades to next major.",
+            "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/extended-support-overview.html",
+            "confidence": "VERIFIED"
+          }
+        },
+        {
+          "lifecycleEventType": "SUPPORTED",
+          "date": "2026-05-21",
+          "regions": [
+            "all"
+          ],
+          "impactRisks": [],
+          "description": "Amazon Aurora MySQL 8.4 released on Amazon RDS"
+        }
+      ],
       "serviceCode": "rds-aurora",
       "engine": "mysql",
       "versionNumber": "8.4",
       "status": "STANDARD_SUPPORT",
       "provenance": {
-        "source": "DOCS_CRAWLED",
-        "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.release-calendars.html",
-        "lastVerified": "2026-11-18"
+        "source": "API",
+        "confidence": "VERIFIED",
+        "sourceUrl": null,
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -14939,7 +15573,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -15008,7 +15642,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -15077,7 +15711,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -15140,7 +15774,7 @@
             "apiDate": "2022-03-10",
             "source": "DOCS_CRAWLED",
             "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-            "lastVerified": "2026-11-18"
+            "lastVerified": "2026-12-14"
           }
         }
       ],
@@ -15152,7 +15786,7 @@
         "source": "API",
         "confidence": "NEEDS_REVIEW",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -15221,7 +15855,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -15290,7 +15924,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -15359,7 +15993,7 @@
         "source": "API",
         "confidence": "VERIFIED",
         "sourceUrl": null,
-        "lastVerified": "2026-11-26"
+        "lastVerified": "2026-12-14"
       }
     },
     {
@@ -15425,10 +16059,10 @@
       "versionNumber": "18",
       "status": "STANDARD_SUPPORT",
       "provenance": {
-        "source": "DOCS_CRAWLED",
-        "confidence": "NEEDS_REVIEW",
-        "sourceUrl": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html",
-        "lastVerified": "2026-11-18"
+        "source": "API",
+        "confidence": "VERIFIED",
+        "sourceUrl": null,
+        "lastVerified": "2026-12-14"
       }
     }
   ]
